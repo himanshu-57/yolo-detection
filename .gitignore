@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.engine
+runs/
+data/
+datasets/
+.env
+.ipynb_checkpoints/
