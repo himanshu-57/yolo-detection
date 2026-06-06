@@ -2,7 +2,7 @@
 
 Object detection pipeline using YOLOv8, trained on a custom dataset and deployed with a FastAPI backend and Streamlit frontend.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-url.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://yolo-detection-mf5a8u8xdfzkgyp6uq45yq.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 
 ---
