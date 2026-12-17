@@ -18,3 +18,4 @@ Upload a road image to detect buses, motorcycles, cars and trucks.
 ## Limitations
 - Works on still images only.
 - The test set is small, so performance on other roads and lighting may be lower.
+- Struggles with aerial photos with small vehicles.
