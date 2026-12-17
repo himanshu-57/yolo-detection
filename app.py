@@ -6,7 +6,7 @@ st.title("Vehicle Detection (YOLOv8)")
 
 @st.cache_resource
 def load_model():
-    return YOLO("best.pt")
+    return YOLO("models/best.pt")
 
 model = load_model()
 conf = st.slider("Confidence threshold", 0.1, 0.9, 0.25)
