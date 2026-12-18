@@ -7,7 +7,7 @@ Upload a road image to detect buses, motorcycles, cars and trucks.
 ## Model
 - YOLOv8n, pretrained weights fine-tuned for 30 epochs at 640 px
 - Trained on a Kaggle T4 GPU
-- Dataset: [https://universe.roboflow.com/exjobb-dq06p/vehicles-k83q3] (3,906 train, 220 validation, 153 test images)
+- Dataset: [Roboflow Universe vehicles dataset](https://universe.roboflow.com/exjobb-dq06p/vehicles-k83q3) (3,906 train, 220 validation, 153 test images)
 
 ## Test results
 
